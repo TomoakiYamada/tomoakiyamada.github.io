@@ -8,7 +8,7 @@ date: 2026-04-09
 location: "Tokyo, Japan"
 ---
 
-- [講義ガイダンス用スライド](lecture-slide-epa-guidance.pdf)
+- [講義ガイダンス用スライド](/teaching/lecture-slide-epa-guidance.pdf)
 
 ## What's New
 

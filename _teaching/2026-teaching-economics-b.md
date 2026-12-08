@@ -8,7 +8,7 @@ date: 2026-04-08
 location: "Tokyo, Japan"
 ---
 
-- [講義ガイダンス用スライド](EconomicsB_Guidance.pdf)
+- [講義ガイダンス用スライド](/teaching/EconomicsB_Guidance.pdf)
 
 ## What's New
 
