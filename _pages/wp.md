@@ -43,6 +43,6 @@ author_profile: true
 
 6. Makoto Saito, Shiba Suzuki, Tomoaki Yamada (2010): [Can Cross-Border Financial Markets Create Good Collateral in a Crisis?](https://www.imes.boj.or.jp/research/abstracts/english/10-E-19.html) IMES Discussion Paper Series. [🔗 PDF](https://www.imes.boj.or.jp/research/papers/english/10-E-19.pdf)
 
-7. Tomoaki Yamada (2007): [Consumption, Working Hours, and Wealth Determination in Life Cycle](https://www.boj.or.jp/en/research/wps_rev/wps_2007/wp07e14.htm), Bank of Japan Working Paper Series, No. 07-E-14. [🔗 PDF](https://www.boj.or.jp/en/research/wps_rev/wps_2007/data/wp07e14.pdf)
+7. Naohito Abe, Noriko Inakura, Tomoaki Yamada (2007): [Consumption, Working Hours, and Wealth Determination in a Life Cycle Model](https://www.boj.or.jp/en/research/wps_rev/wps_2007/wp07e14.htm), Bank of Japan Working Paper Series, No. 07-E-14. [🔗 PDF](https://www.boj.or.jp/en/research/wps_rev/wps_2007/data/wp07e14.pdf)
 
 8. Tomoaki Yamada (2006): Unemployment Insurance and Savings under Establishment Dynamics, COE/RES Discussion Paper Series. [🔗 PDF](Yamada_2006.pdf)
