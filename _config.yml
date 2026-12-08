@@ -183,6 +183,7 @@ exclude:
   - LICENSE
   - local
   - log
+  - MANUAL.md
   - node_modules
   - package.json*
   - Rakefile
