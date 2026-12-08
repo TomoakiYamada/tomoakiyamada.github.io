@@ -34,7 +34,7 @@ redirect_from:
 
 著書
 ------
-- S. Kitao an T. Yamada (2026), ``Dimensions of Inequality in Japan --Distributions of Earnings, Income, Consumption and Wealth--," Coming Soon.
+- S. Kitao and T. Yamada (2027), "[Dimensions of Inequality in Japan: Distributions of Earnings, Income and Wealth](https://link.springer.com/book/9789819202249)," Springer, 2027年1月刊行予定
 - 北尾早霧・砂川武貴・山田知明『定量的マクロ経済学と数値計算』日本評論社、2024年
 
 日本語論文

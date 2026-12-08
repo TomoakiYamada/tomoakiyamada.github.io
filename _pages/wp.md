@@ -15,7 +15,7 @@ author_profile: true
 1. Kitao, Sagiri, Michio Suzuki and Tomoaki Yamada (2025): [Earnings Inequality Analysis Using Administrative Tax Data](https://www.rieti.go.jp/en/publications/summary/25090002.html), RIETI Discussion Paper Series, 25-J-020. [🔗 RIETI DP](https://www.rieti.go.jp/jp/publications/dp/25j020.pdf), [🔗 CREPE](https://www.crepe.e.u-tokyo.ac.jp/results/2025/CREPEDP175.pdf), Japanese.
 
 2. Tomoaki Yamada (2024): Exploring the Relationship Between Population Ageing and Labour Share.
-[🔗 Slide](Yamada_FFJ-Banque_de_France_2024), [🔗 Program](http://ffj.ehess.fr/upload/Actualites/Events/2024/02-12-2024_Programme_Whole%20day_web.pdf)
+[🔗 Slide](Yamada_FFJ-Banque_de_France_2024.pdf), [🔗 Program](http://ffj.ehess.fr/upload/Actualites/Events/2024/02-12-2024_Programme_Whole%20day_web.pdf)
 
 1. Kitao, Sagiri, and Tomoaki Yamada (2024): [Inequality Dynamics in Japan, 1981-2021](https://www.esri.cao.go.jp/en/esri/archive/e_dis/2024/e_dis392-e.html), ESRI Discussion Paper Series, No. 392.
 [🔗 ESRI DP](https://www.esri.cao.go.jp/en/esri/content/e_dis392.pdf),
@@ -29,7 +29,7 @@ author_profile: true
 [🔗 RIETI DP](https://www.rieti.go.jp/jp/publications/dp/19e034.pdf), [🔗 Data](Kitao_Yamada_2019_RIETI_Modified.xlsx), [🔗 Slide](Kitao_Yamada_Slide_2019.pdf)
 
 1. Masayuki Inui, Nao Sudo, Tomoaki Yamada (2017): [Effects of Monetary Policy Shocks on Inequality in Japan](https://www.bis.org/publ/work642.htm), BIS Working Paper.
-[🔗 PDF](https://www.bis.org/publ/work642.pdf), [🔗 Slide](Inui_Sudo_Yamada_Slide_2020), [🔗 BOJ WP](https://www.boj.or.jp/en/research/wps_rev/wps_2017/wp17e03.htm), [🔗 日本語版](https://www.boj.or.jp/research/wps_rev/wps_2017/wp17j06.htm)
+[🔗 PDF](https://www.bis.org/publ/work642.pdf), [🔗 Slide](Inui_Sudo_Yamada_Slide_2020.pdf), [🔗 BOJ WP](https://www.boj.or.jp/en/research/wps_rev/wps_2017/wp17e03.htm), [🔗 日本語版](https://www.boj.or.jp/research/wps_rev/wps_2017/wp17j06.htm)
 
 1. Nao Sudo, Michio Suzuki, Tomoaki Yamada (2014): Effects of Demographic Change on the Expenditure Composition in Japanese Economy.
 
